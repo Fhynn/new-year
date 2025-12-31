@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tahun Baru 2026 | Alfhin Hidayat</title>
+    <meta name="description" content="Website perayaan tahun baru minimalist hitam putih oleh Alfhin Hidayat">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'slide-up': 'slideUp 0.6s ease-out forwards',
+                        'float': 'float 3s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                        'spark': 'spark 0.6s ease-out forwards',
+                        'firework': 'firework 1.5s ease-out forwards',
+                        'firework-explode': 'fireworkExplode 0.8s ease-out forwards',
+                        'zoom-in': 'zoomIn 0.8s ease-out forwards',
+                        'shimmer': 'shimmer 2s infinite',
+                        'balloon-rise': 'balloonRise 8s ease-in infinite',
+                        'tick': 'tick 0.5s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(40px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: '0.5', boxShadow: '0 0 10px rgba(255,255,255,0.1)' },
+                            '50%': { opacity: '1', boxShadow: '0 0 20px rgba(255,255,255,0.3)' },
+                        },
+                        spark: {
+                            '0%': { transform: 'scale(0) rotate(0deg)', opacity: '1' },
+                            '100%': { transform: 'scale(1) rotate(180deg)', opacity: '0' },
+                        },
+                        firework: {
+                            '0%': { transform: 'translateY(100vh) scale(0)' },
+                            '50%': { transform: 'translateY(50vh) scale(1)' },
+                            '100%': { transform: 'translateY(0) scale(0)' },
+                        },
+                        fireworkExplode: {
+                            '0%': { transform: 'scale(0)', opacity: '1' },
+                            '100%': { transform: 'scale(1.5)', opacity: '0' },
+                        },
+                        zoomIn: {
+                            '0%': { transform: 'scale(0.8)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% center' },
+                            '100%': { backgroundPosition: '200% center' },
+                        },
+                        balloonRise: {
+                            '0%': { transform: 'translateY(100vh) rotate(0deg)' },
+                            '100%': { transform: 'translateY(-100px) rotate(var(--rotate))' },
+                        },
+                        tick: {
+                            '0%': { transform: 'scale(1)' },
+                            '50%': { transform: 'scale(1.1)' },
+                            '100%': { transform: 'scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body { 
+            background: #000; 
+            color: #fff;
+            overflow-x: hidden;
+        }
+        
+        /* Grain texture overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="200" height="200"%3E%3Cfilter id="noise"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noise)" opacity="0.05"/%3E%3C/svg%3E');
+            pointer-events: none;
+            z-index: 1;
+            mix-blend-mode: overlay;
+        }
+
+        /* Minimalist glass effect */
+        .minimal-glass {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Hover effects */
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #111; }
+        ::-webkit-scrollbar-thumb { background: #444; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #666; }
+
+        /* Typography */
+        .text-balance { text-wrap: balance; }
+        
+        /* Animation delays */
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-600 { animation-delay: 0.6s; }
+
+        /* Spark effect */
+        .spark {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        /* Firework particle */
+        .firework-particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(90deg, #fff 0%, #888 50%, #fff 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Clock styling */
+        .clock-face {
+            position: relative;
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        @media (min-width: 640px) {
+            .clock-face {
+                width: 200px;
+                height: 200px;
+            }
+        }
+
+        .clock-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 12px;
+            height: 12px;
+            background: white;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+        }
+
+        .hour-hand, .minute-hand, .second-hand {
+            position: absolute;
+            bottom: 50%;
+            left: 50%;
+            transform-origin: bottom center;
+            border-radius: 4px 4px 0 0;
+        }
+
+        .hour-hand {
+            width: 4px;
+            height: 40px;
+            background: white;
+            margin-left: -2px;
+        }
+
+        @media (min-width: 640px) {
+            .hour-hand {
+                height: 50px;
+            }
+        }
+
+        .minute-hand {
+            width: 3px;
+            height: 60px;
+            background: #ccc;
+            margin-left: -1.5px;
+        }
+
+        @media (min-width: 640px) {
+            .minute-hand {
+                height: 70px;
+            }
+        }
+
+        .second-hand {
+            width: 2px;
+            height: 70px;
+            background: #ff4444;
+            margin-left: -1px;
+        }
+
+        @media (min-width: 640px) {
+            .second-hand {
+                height: 80px;
+            }
+        }
+
+        /* Clock numbers */
+        .clock-number {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            text-align: center;
+            line-height: 24px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        @media (min-width: 640px) {
+            .clock-number {
+                width: 30px;
+                height: 30px;
+                font-size: 14px;
+                line-height: 30px;
+            }
+        }
+
+        /* Celebration mask */
+        .celebration-mask {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.95);
+            z-index: 100;
+            display: none;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        /* Balloon styling - simple */
+        .balloon {
+            position: absolute;
+            width: 40px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        @media (min-width: 640px) {
+            .balloon {
+                width: 50px;
+                height: 65px;
+            }
+        }
+
+        .balloon::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 1px;
+            height: 15px;
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Responsive typography */
+        .responsive-heading {
+            font-size: 3.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .responsive-heading {
+                font-size: 5rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .responsive-heading {
+                font-size: 7rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .responsive-heading {
+                font-size: 9rem;
+            }
+        }
+
+        /* Tap target sizing for mobile */
+        .tap-target {
+            min-height: 44px;
+            min-width: 44px;
+        }
+
+        /* Mobile-friendly grid */
+        .mobile-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        @media (min-width: 640px) {
+            .mobile-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 16px;
+            }
+        }
+
+        /* Mobile spacing */
+        .mobile-section {
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 640px) {
+            .mobile-section {
+                margin-bottom: 3rem;
+            }
+        }
+
+        /* Mobile padding */
+        .mobile-padding {
+            padding: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .mobile-padding {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Celebration Mask (Fullscreen overlay for New Year) -->
+    <div id="celebrationMask" class="celebration-mask">
+        <div class="flex flex-col items-center justify-center min-h-full py-8">
+            <!-- Countdown 30 detik terakhir -->
+            <div id="midnightCountdown" class="text-center mb-8 hidden">
+                <div class="text-5xl sm:text-7xl md:text-8xl font-bold mb-4">
+                    <div id="finalSeconds" class="digital-digit">30</div>
+                </div>
+                <p class="text-lg sm:text-xl text-gray-400">Detik menuju 2026</p>
+            </div>
+
+            <!-- Celebration Content -->
+            <div id="celebrationContent" class="text-center hidden w-full max-w-2xl">
+                <!-- Main Celebration Text -->
+                <div class="mb-8">
+                    <h1 class="text-5xl sm:text-7xl md:text-8xl font-bold mb-4 gradient-text">
+                        2026
+                    </h1>
+                    <p class="text-2xl sm:text-3xl md:text-4xl font-semibold mb-4">
+                        Selamat Tahun Baru! 🎉
+                    </p>
+                    <div class="w-24 h-1 bg-white/30 mx-auto mb-4"></div>
+                    <p class="text-lg sm:text-xl text-gray-400 mb-6">"Gaskeun tahun 2026, jangan cuma jadi wishlist doang!"</p>
+                </div>
+
+                <!-- Celebration Stats -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
+                    <div class="minimal-glass p-4 rounded-2xl">
+                        <div class="text-xl sm:text-2xl font-bold mb-1" id="celebrationCounter">00:00</div>
+                        <p class="text-xs text-gray-400">Waktu di 2026</p>
+                    </div>
+                    <div class="minimal-glass p-4 rounded-2xl">
+                        <div class="text-xl sm:text-2xl font-bold mb-1" id="fireworksLaunched">0</div>
+                        <p class="text-xs text-gray-400">Kembang Api</p>
+                    </div>
+                    <div class="minimal-glass p-4 rounded-2xl">
+                        <div class="text-xl sm:text-2xl font-bold mb-1" id="globalWishes">0</div>
+                        <p class="text-xs text-gray-400">Harapan Global</p>
+                    </div>
+                    <div class="minimal-glass p-4 rounded-2xl">
+                        <div class="text-xl sm:text-2xl font-bold mb-1" id="timeZoneCount">24</div>
+                        <p class="text-xs text-gray-400">Zona Waktu</p>
+                    </div>
+                </div>
+
+                <!-- Quotes Gen Z -->
+                <div class="minimal-glass p-6 rounded-3xl mb-8">
+                    <p class="text-lg mb-4" id="genZQuote">
+                        "2026 bukan cuma angka, itu timeline dimana lo bisa jadi versi terbaik dari diri lo!"
+                    </p>
+                    <div class="flex items-center justify-center gap-3">
+                        <div class="w-10 h-10 rounded-full minimal-glass flex items-center justify-center">
+                            <i class="fas fa-quote-left text-sm"></i>
+                        </div>
+                        <p class="text-gray-400 text-sm">~ Alfhin Hidayat</p>
+                    </div>
+                </div>
+
+                <!-- Celebration Actions -->
+                <div class="flex flex-col sm:flex-row gap-3 justify-center mb-8">
+                    <button id="massiveFireworks" class="px-6 py-3 minimal-glass rounded-full hover-lift flex items-center justify-center gap-2 tap-target">
+                        <i class="fas fa-fire"></i>
+                        <span class="text-sm sm:text-base">Luncurkan Kembang Api</span>
+                    </button>
+                    <button id="releaseBalloons" class="px-6 py-3 minimal-glass rounded-full hover-lift flex items-center justify-center gap-2 tap-target">
+                        <i class="fas fa-compass"></i>
+                        <span class="text-sm sm:text-base">Lepas Balon</span>
+                    </button>
+                </div>
+
+                <!-- Continue Button -->
+                <button id="closeCelebration" class="px-8 py-4 bg-white text-black text-lg font-bold rounded-full hover-lift hover:bg-gray-200 transition-all tap-target w-full sm:w-auto">
+                    Lanjutkan Perayaan
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Music Toggle -->
+    <button id="musicBtn" class="fixed top-4 right-4 z-50 w-10 h-10 flex items-center justify-center rounded-full minimal-glass hover-lift group tap-target">
+        <i class="fas fa-play text-sm" id="musicIcon"></i>
+        <div class="absolute inset-0 rounded-full border border-white/20 scale-0 group-hover:scale-110 transition-transform duration-300"></div>
+    </button>
+
+    <!-- Sound Toggle -->
+    <button id="soundToggle" class="fixed top-20 right-4 z-50 w-10 h-10 flex items-center justify-center rounded-full minimal-glass hover-lift group tap-target">
+        <i class="fas fa-volume-up text-sm" id="soundIcon"></i>
+        <div class="absolute inset-0 rounded-full border border-white/20 scale-0 group-hover:scale-110 transition-transform duration-300"></div>
+    </button>
+
+    <!-- Countdown Party Horn -->
+    <button id="partyHornBtn" class="fixed bottom-4 right-4 z-50 w-10 h-10 flex items-center justify-center rounded-full minimal-glass hover-lift group tap-target">
+        <i class="fas fa-bullhorn text-sm"></i>
+        <div class="absolute inset-0 rounded-full border border-white/20 scale-0 group-hover:scale-110 transition-transform duration-300"></div>
+    </button>
+
+    <!-- Audio Elements -->
+    <audio id="bgMusic" loop>
+        <source src="https://files.catbox.moe/ldvsrk.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="partyHornSound">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-party-horn-sound-2927.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Elements Containers -->
+    <div id="particles"></div>
+    <div id="balloons"></div>
+
+    <!-- Main Countdown Page -->
+    <div id="mainPage">
+        <main class="min-h-screen container mx-auto px-4 py-8 relative z-10">
+            
+            <!-- Header -->
+            <header class="text-center mb-8 animate-fade-in">
+                <div class="inline-block px-3 py-1 mb-3 border border-white/20 rounded-full text-xs tracking-widest opacity-60">
+                    HITUNGAN MUNDUR MENUJU
+                </div>
+                <h1 class="responsive-heading font-display font-bold mb-3 tracking-tight leading-none animate-pulse-glow">
+                    2026
+                </h1>
+                <div class="w-16 h-px bg-white/30 mx-auto mb-3"></div>
+                <p id="typing-text" class="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto px-4 text-balance min-h-[24px]"></p>
+            </header>
+
+            <!-- Countdown -->
+            <section class="mobile-grid mb-8 animate-slide-up delay-200">
+                <!-- Days -->
+                <div class="minimal-glass p-4 rounded-2xl hover-lift">
+                    <div class="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-1" id="days">00</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider">Hari</div>
+                </div>
+                <!-- Hours -->
+                <div class="minimal-glass p-4 rounded-2xl hover-lift">
+                    <div class="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-1" id="hours">00</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider">Jam</div>
+                </div>
+                <!-- Minutes -->
+                <div class="minimal-glass p-4 rounded-2xl hover-lift">
+                    <div class="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-1" id="minutes">00</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider">Menit</div>
+                </div>
+                <!-- Seconds -->
+                <div class="minimal-glass p-4 rounded-2xl hover-lift">
+                    <div class="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-1" id="seconds">00</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider">Detik</div>
+                </div>
+            </section>
+
+            <!-- Jam Analog yang Benar -->
+            <section class="mb-8 animate-fade-in">
+                <div class="max-w-md mx-auto minimal-glass p-6 rounded-3xl">
+                    <h3 class="text-lg font-semibold mb-4 text-center">Waktu Saat Ini</h3>
+                    <div class="clock-face mx-auto mb-4">
+                        <!-- Numbers -->
+                        <div class="clock-number" style="top: 10px; left: 50%; transform: translateX(-50%);">12</div>
+                        <div class="clock-number" style="top: 50%; right: 10px; transform: translateY(-50%);">3</div>
+                        <div class="clock-number" style="bottom: 10px; left: 50%; transform: translateX(-50%);">6</div>
+                        <div class="clock-number" style="top: 50%; left: 10px; transform: translateY(-50%);">9</div>
+                        
+                        <!-- Hour marks -->
+                        <div class="absolute top-0 left-1/2 w-2 h-3 bg-white/50 -translate-x-1/2"></div>
+                        <div class="absolute top-1/2 right-0 w-3 h-2 bg-white/50 -translate-y-1/2"></div>
+                        <div class="absolute bottom-0 left-1/2 w-2 h-3 bg-white/50 -translate-x-1/2"></div>
+                        <div class="absolute top-1/2 left-0 w-3 h-2 bg-white/50 -translate-y-1/2"></div>
+                        
+                        <!-- Hands -->
+                        <div class="hour-hand" id="hourHand"></div>
+                        <div class="minute-hand" id="minuteHand"></div>
+                        <div class="second-hand" id="secondHand"></div>
+                        
+                        <!-- Center -->
+                        <div class="clock-center"></div>
+                    </div>
+                    <p class="text-center text-lg font-mono" id="currentTime">00:00:00</p>
+                    <p class="text-center text-gray-400 text-sm mt-1" id="currentDate">1 Januari 2025</p>
+                </div>
+            </section>
+
+            <!-- Quotes Gen Z -->
+            <section class="mb-8 animate-fade-in">
+                <div class="minimal-glass p-6 rounded-3xl">
+                    <div class="text-center">
+                        <i class="fas fa-quote-left text-2xl text-gray-600 mb-3"></i>
+                        <p id="quoteText" class="text-lg mb-3 font-light">"Mending kita gaskeun 2026 daripada nunggu perfect timing yang ga pernah dateng!"</p>
+                        <p id="quoteAuthor" class="text-gray-500 text-sm">— Alfhin Hidayat</p>
+                        <button id="newQuote" class="mt-4 px-4 py-2 border border-white/20 rounded-full text-xs hover:bg-white/10 transition-colors tap-target">
+                            Quote Lainnya
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Content Grid -->
+            <section class="grid lg:grid-cols-5 gap-4 sm:gap-6 animate-slide-up delay-400">
+                
+                <!-- Form Section -->
+                <div class="lg:col-span-2 minimal-glass p-5 sm:p-6 rounded-3xl">
+                    <h2 class="text-xl font-display font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-pen-nib"></i>
+                        <span>Kirim Harapan</span>
+                    </h2>
+                    
+                    <form id="wishForm" class="space-y-4">
+                        <div class="relative">
+                            <input 
+                                type="text" 
+                                id="nameInput" 
+                                maxlength="25" 
+                                required 
+                                class="peer w-full bg-transparent border-b-2 border-white/10 px-0 pt-4 pb-2 text-white placeholder-transparent focus:outline-none focus:border-white transition-colors text-sm sm:text-base"
+                                placeholder="Nama Kamu">
+                            <label 
+                                for="nameInput" 
+                                class="absolute left-0 top-0 text-xs text-gray-500 transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-3 peer-focus:top-0 peer-focus:text-xs peer-focus:text-white">
+                                Nama / Inisial (Maks 25)
+                            </label>
+                        </div>
+                        
+                        <div class="relative">
+                            <textarea 
+                                id="messageInput" 
+                                required 
+                                maxlength="250" 
+                                rows="3"
+                                class="peer w-full bg-transparent border-b-2 border-white/10 px-0 pt-4 pb-2 text-white placeholder-transparent focus:outline-none focus:border-white transition-colors resize-none text-sm sm:text-base"
+                                placeholder="Harapan Kamu"></textarea>
+                            <label 
+                                for="messageInput" 
+                                class="absolute left-0 top-0 text-xs text-gray-500 transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-3 peer-focus:top-0 peer-focus:text-xs peer-focus:text-white">
+                                Harapan untuk 2026 (Maks 250)
+                            </label>
+                        </div>
+                        
+                        <button 
+                            type="submit" 
+                            class="w-full py-3 mt-4 bg-white text-black rounded-full font-display font-semibold text-sm sm:text-base hover-lift hover:bg-gray-200 active:scale-95 transition-all tap-target">
+                            Kirim ke Alam Semesta
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Messages Section -->
+                <div class="lg:col-span-3 minimal-glass rounded-3xl flex flex-col" style="height: 400px;">
+                    <div class="p-4 border-b border-white/10 flex justify-between items-center">
+                        <div>
+                            <h2 class="text-lg font-display font-bold flex items-center gap-2">
+                                <i class="fa-solid fa-globe"></i>
+                                <span>Harapan Global</span>
+                            </h2>
+                            <p class="text-xs text-gray-500 mt-1">
+                                <span id="wishCount">0</span> harapan dari seluruh dunia
+                            </p>
+                        </div>
+                        <button id="refreshWishes" class="p-2 rounded-full hover:bg-white/10 transition-colors tap-target">
+                            <i class="fas fa-sync-alt text-sm"></i>
+                        </button>
+                    </div>
+
+                    <div id="loading" class="absolute inset-0 flex flex-col items-center justify-center bg-black/90 z-20">
+                        <div class="w-10 h-10 border-2 border-white/20 border-t-white rounded-full animate-spin mb-3"></div>
+                        <p class="text-xs text-gray-400 tracking-widest animate-pulse">MEMUAT...</p>
+                    </div>
+
+                    <div class="flex-1 overflow-y-auto p-4" id="messagesListContainer">
+                        <div id="messagesList" class="space-y-3"></div>
+                        <div id="emptyState" class="hidden flex flex-col items-center justify-center h-full text-gray-600 py-8">
+                            <i class="fa-regular fa-comment-dots text-3xl mb-3"></i>
+                            <p class="text-sm text-center">Jadilah yang pertama<br>mengirim harapan!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Countdown Trigger -->
+            <section class="mt-8 text-center animate-fade-in">
+                <div class="inline-block minimal-glass px-4 py-3 rounded-2xl">
+                    <p class="text-sm mb-2">Siap untuk momen spesial?</p>
+                    <button id="testCelebration" class="px-6 py-2 border border-white/20 rounded-full hover:bg-white/10 transition-colors text-sm tap-target">
+                        Preview Perayaan
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="relative w-full py-6 border-t border-white/10 z-10">
+            <div class="container mx-auto px-4 flex flex-col items-center justify-center gap-4">
+                <div class="text-center">
+                    <h4 class="font-display text-base mb-1">Alfhin Hidayat</h4>
+                    <p class="text-xs text-gray-500">© 2025-2026 • Gaskeun terus!</p>
+                </div>
+                
+                <div class="flex items-center gap-3">
+                    <button id="triggerFireworks" class="px-3 py-1 border border-white/20 rounded-full text-xs hover:bg-white/10 transition-colors flex items-center gap-1 tap-target">
+                        <i class="fas fa-fire text-xs"></i>
+                        <span>Test Kembang Api</span>
+                    </button>
+                    <a href="https://github.com/Fhynn" target="_blank" class="w-8 h-8 flex items-center justify-center rounded-full minimal-glass hover-lift tap-target">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://wa.me/6289635560147" target="_blank" class="w-8 h-8 flex items-center justify-center rounded-full minimal-glass hover-lift tap-target">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-app.js";
+        import { getDatabase, ref, push, onValue, query, limitToLast } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-database.js";
+
+        // Firebase Configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyDG8ABSlvv_nA8rba2_VxHJ5RbS9MHdKLw",
+            authDomain: "fhinz-newyears.firebaseapp.com",
+            databaseURL: "https://fhinz-newyears-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "fhinz-newyears",
+            storageBucket: "fhinz-newyears.firebasestorage.app",
+            messagingSenderId: "1042720135642",
+            appId: "1:1042720135642:web:70c27e158cfac0eadac8e3"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+        const messagesRef = ref(database, 'wishes2026');
+
+        // Variables
+        let fireworksLaunched = 0;
+        let celebrationActive = false;
+        let finalCountdown = null;
+        let soundEnabled = true;
+        let lastSecond = -1;
+
+        // Update clock function
+        function updateClock() {
+            const now = new Date();
+            const hours = now.getHours();
+            const minutes = now.getMinutes();
+            const seconds = now.getSeconds();
+            
+            // Update digital time
+            const timeStr = `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+            document.getElementById('currentTime').textContent = timeStr;
+            
+            // Update date
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('currentDate').textContent = now.toLocaleDateString('id-ID', options);
+            
+            // Calculate angles for clock hands
+            const secondAngle = seconds * 6; // 360/60 = 6 degrees per second
+            const minuteAngle = minutes * 6 + seconds * 0.1; // 6 degrees per minute + 0.1 degree per second
+            const hourAngle = (hours % 12) * 30 + minutes * 0.5; // 30 degrees per hour + 0.5 degree per minute
+            
+            // Apply rotations
+            document.getElementById('secondHand').style.transform = `rotate(${secondAngle}deg)`;
+            document.getElementById('minuteHand').style.transform = `rotate(${minuteAngle}deg)`;
+            document.getElementById('hourHand').style.transform = `rotate(${hourAngle}deg)`;
+        }
+
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date();
+            const newYear = new Date('2026-01-01T00:00:00');
+            const diff = newYear - now;
+
+            // Update clock
+            updateClock();
+
+            // Check if it's the final 30 seconds
+            const totalSeconds = Math.floor(diff / 1000);
+            
+            if (totalSeconds <= 30 && totalSeconds > 0) {
+                if (!finalCountdown) {
+                    startFinalCountdown(totalSeconds);
+                }
+                
+                // Play tick sound for each second
+                if (soundEnabled && lastSecond !== totalSeconds) {
+                    lastSecond = totalSeconds;
+                    playTickSound();
+                    
+                    // Visual effect for tick
+                    document.getElementById('seconds').classList.add('animate-tick');
+                    setTimeout(() => {
+                        document.getElementById('seconds').classList.remove('animate-tick');
+                    }, 500);
+                }
+            }
+
+            if (diff <= 0) {
+                // It's 2026!
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+                
+                if (!celebrationActive) {
+                    celebrationActive = true;
+                    triggerNewYearCelebration();
+                }
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        // Play tick sound
+        function playTickSound() {
+            if (!soundEnabled) return;
+            
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                
+                oscillator.frequency.value = 800;
+                oscillator.type = 'sine';
+                
+                gainNode.gain.setValueAtTime(0.1, audioContext.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+                
+                oscillator.start();
+                oscillator.stop(audioContext.currentTime + 0.1);
+            } catch (e) {
+                console.log("Audio tidak didukung");
+            }
+        }
+
+        // Final Countdown (last 30 seconds)
+        function startFinalCountdown(startSeconds) {
+            finalCountdown = true;
+            document.getElementById('celebrationMask').style.display = 'block';
+            document.getElementById('midnightCountdown').classList.remove('hidden');
+            
+            let seconds = startSeconds;
+            const countdownInterval = setInterval(() => {
+                document.getElementById('finalSeconds').textContent = String(seconds).padStart(2, '0');
+                
+                // Create visual effect
+                if (seconds <= 10) {
+                    createIntenseSpark();
+                }
+                
+                seconds--;
+                
+                if (seconds < 0) {
+                    clearInterval(countdownInterval);
+                    document.getElementById('midnightCountdown').classList.add('hidden');
+                    document.getElementById('celebrationContent').classList.remove('hidden');
+                    
+                    // Massive celebration
+                    startMassiveCelebration();
+                }
+            }, 1000);
+        }
+
+        // Start massive celebration
+        function startMassiveCelebration() {
+            // Play party horn
+            if (soundEnabled) {
+                try {
+                    document.getElementById('partyHornSound').play();
+                } catch (e) {
+                    console.log("Suara tidak dapat diputar");
+                }
+            }
+            
+            // Massive confetti
+            confetti({
+                particleCount: 300,
+                spread: 100,
+                origin: { y: 0.6 }
+            });
+            
+            // Launch multiple fireworks
+            for (let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight;
+                    createFirework(x, y, true);
+                }, i * 200);
+            }
+            
+            // Release balloons
+            releaseBalloons(30);
+            
+            // Start celebration timer
+            startCelebrationTimer();
+            
+            // Update fireworks counter
+            setInterval(() => {
+                document.getElementById('fireworksLaunched').textContent = fireworksLaunched;
+            }, 1000);
+        }
+
+        // New Year Celebration
+        function triggerNewYearCelebration() {
+            // Show celebration mask
+            document.getElementById('celebrationMask').style.display = 'block';
+            document.getElementById('celebrationContent').classList.remove('hidden');
+            
+            // Play celebration sounds
+            if (soundEnabled) {
+                try {
+                    document.getElementById('partyHornSound').play();
+                    if (!isPlaying) {
+                        bgMusic.play();
+                        musicIcon.classList.remove('fa-play');
+                        musicIcon.classList.add('fa-pause');
+                        isPlaying = true;
+                    }
+                } catch (e) {
+                    console.log("Suara tidak dapat diputar");
+                }
+            }
+            
+            // Start celebration effects
+            startMassiveCelebration();
+        }
+
+        // Initialize clock and countdown
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        updateClock();
+
+        // Typing Effect
+        const phrases = [
+            "Babak baru dimulai...",
+            "Buat setiap momen berarti",
+            "Mimpi lebih besar, raih lebih tinggi",
+            "Perjalananmu dimulai di sini",
+            "2026 gaskeun aja!",
+            "Masa depan belum tertulis"
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeEffect() {
+            const current = phrases[phraseIndex];
+            const typingEl = document.getElementById('typing-text');
+
+            if (!isDeleting && charIndex < current.length) {
+                typingEl.textContent = current.substring(0, charIndex + 1);
+                charIndex++;
+                setTimeout(typeEffect, 100);
+            } else if (isDeleting && charIndex > 0) {
+                typingEl.textContent = current.substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(typeEffect, 50);
+            } else if (!isDeleting && charIndex === current.length) {
+                setTimeout(() => { isDeleting = true; typeEffect(); }, 2000);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                setTimeout(typeEffect, 500);
+            }
+        }
+
+        typeEffect();
+
+        // Music Toggle
+        const musicBtn = document.getElementById('musicBtn');
+        const bgMusic = document.getElementById('bgMusic');
+        const musicIcon = document.getElementById('musicIcon');
+        let isPlaying = false;
+
+        musicBtn.addEventListener('click', () => {
+            if (isPlaying) {
+                bgMusic.pause();
+                musicIcon.classList.remove('fa-pause');
+                musicIcon.classList.add('fa-play');
+            } else {
+                bgMusic.play().catch(e => console.log("Musik tidak dapat diputar"));
+                musicIcon.classList.remove('fa-play');
+                musicIcon.classList.add('fa-pause');
+            }
+            isPlaying = !isPlaying;
+        });
+
+        // Sound Toggle
+        const soundToggle = document.getElementById('soundToggle');
+        const soundIcon = document.getElementById('soundIcon');
+
+        soundToggle.addEventListener('click', () => {
+            soundEnabled = !soundEnabled;
+            if (soundEnabled) {
+                soundIcon.classList.remove('fa-volume-mute');
+                soundIcon.classList.add('fa-volume-up');
+            } else {
+                soundIcon.classList.remove('fa-volume-up');
+                soundIcon.classList.add('fa-volume-mute');
+            }
+        });
+
+        // Party Horn
+        const partyHornBtn = document.getElementById('partyHornBtn');
+        const partyHornSound = document.getElementById('partyHornSound');
+
+        partyHornBtn.addEventListener('click', () => {
+            partyHornSound.currentTime = 0;
+            if (soundEnabled) {
+                partyHornSound.play().catch(e => console.log("Suara tidak dapat diputar"));
+            }
+            createSparkEffect();
+        });
+
+        // Create Fireworks
+        function createFirework(x, y, isMassive = false) {
+            fireworksLaunched++;
+            const colors = ['#ffffff', '#888888', '#cccccc', '#aaaaaa'];
+            const particles = isMassive ? 150 : 80;
+            
+            for (let i = 0; i < particles; i++) {
+                setTimeout(() => {
+                    const particle = document.createElement('div');
+                    particle.className = 'firework-particle';
+                    particle.style.left = x + 'px';
+                    particle.style.top = y + 'px';
+                    particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    particle.style.transform = `translate(${Math.random() * 300 - 150}px, ${Math.random() * 300 - 150}px)`;
+                    particle.style.animation = 'firework-explode 0.8s ease-out forwards';
+                    document.getElementById('particles').appendChild(particle);
+                    
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 800);
+                }, i * 5);
+            }
+            
+            // Confetti effect
+            confetti({
+                particleCount: isMassive ? 150 : 80,
+                spread: isMassive ? 100 : 70,
+                origin: { x: x / window.innerWidth, y: y / window.innerHeight },
+                colors: ['#ffffff', '#888888', '#000000']
+            });
+        }
+
+        // Create intense spark effect
+        function createIntenseSpark() {
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const spark = document.createElement('div');
+                    spark.className = 'spark';
+                    spark.style.left = '50%';
+                    spark.style.top = '50%';
+                    spark.style.width = '4px';
+                    spark.style.height = '4px';
+                    spark.style.background = '#ffffff';
+                    spark.style.boxShadow = '0 0 8px #ffffff';
+                    spark.style.animation = 'spark 0.3s ease-out forwards';
+                    document.getElementById('particles').appendChild(spark);
+                    
+                    setTimeout(() => {
+                        spark.remove();
+                    }, 300);
+                }, i * 10);
+            }
+        }
+
+        // Release Balloons (SIMPLE VERSION)
+        function releaseBalloons(count = 20) {
+            const balloonsContainer = document.getElementById('balloons');
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const balloon = document.createElement('div');
+                    balloon.className = 'balloon';
+                    balloon.style.left = Math.random() * 100 + 'vw';
+                    balloon.style.setProperty('--rotate', Math.random() * 20 - 10 + 'deg');
+                    balloon.style.animationDelay = Math.random() * 2 + 's';
+                    balloon.style.animation = 'balloon-rise 8s ease-in forwards';
+                    balloon.style.opacity = Math.random() * 0.4 + 0.3;
+                    balloonsContainer.appendChild(balloon);
+                    
+                    setTimeout(() => {
+                        balloon.remove();
+                    }, 8000);
+                }, i * 100);
+            }
+        }
+
+        // Start Celebration Timer
+        function startCelebrationTimer() {
+            let seconds = 0;
+            setInterval(() => {
+                seconds++;
+                const minutes = Math.floor(seconds / 60);
+                const remainingSeconds = seconds % 60;
+                document.getElementById('celebrationCounter').textContent = 
+                    `${String(minutes).padStart(2, '0')}:${String(remainingSeconds).padStart(2, '0')}`;
+            }, 1000);
+        }
+
+        // Trigger Fireworks Button
+        document.getElementById('triggerFireworks').addEventListener('click', () => {
+            for (let i = 0; i < 3; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight;
+                    createFirework(x, y);
+                }, i * 300);
+            }
+        });
+
+        // Test Celebration Button
+        document.getElementById('testCelebration').addEventListener('click', () => {
+            triggerNewYearCelebration();
+        });
+
+        // Celebration Action Buttons
+        document.getElementById('massiveFireworks').addEventListener('click', () => {
+            for (let i = 0; i < 8; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight;
+                    createFirework(x, y, true);
+                }, i * 200);
+            }
+        });
+
+        document.getElementById('releaseBalloons').addEventListener('click', () => {
+            releaseBalloons(20);
+        });
+
+        // Close Celebration
+        document.getElementById('closeCelebration').addEventListener('click', () => {
+            document.getElementById('celebrationMask').style.display = 'none';
+        });
+
+        // Gen Z Quotes
+        const genZQuotes = [
+            "2026 bukan cuma angka, itu timeline dimana lo bisa jadi versi terbaik dari diri lo!",
+            "Gaskeun 2026! Jangan cuma jadi rencana doang, eksekusi!",
+            "Mending kita gaskeun 2026 daripada nunggu perfect timing yang ga pernah dateng!",
+            "2026 itu kayak blank canvas, lo yang gambar masterpiece-nya!",
+            "Jangan cuma jadi penonton di tahun 2026, jadi pemain utama!",
+            "2026: Waktunya buat upgrade level hidup lo!",
+            "Dreams don't work unless you do. Gaskeun 2026!",
+            "2026 itu bukan tentang resolusi, tapi tentang revolusi diri!",
+            "Jangan sekadar ikut arus di 2026, bikin arus sendiri!",
+            "2026: Less talk, more action. Gas langsung!"
+        ];
+
+        function updateGenZQuote() {
+            const randomQuote = genZQuotes[Math.floor(Math.random() * genZQuotes.length)];
+            document.getElementById('genZQuote').textContent = randomQuote;
+        }
+
+        document.getElementById('newQuote').addEventListener('click', () => {
+            const randomQuote = genZQuotes[Math.floor(Math.random() * genZQuotes.length)];
+            document.getElementById('quoteText').textContent = randomQuote;
+            document.getElementById('quoteAuthor').textContent = "— Alfhin Hidayat";
+        });
+
+        // Load Messages
+        const messagesQuery = query(messagesRef, limitToLast(50));
+        function loadMessages() {
+            onValue(messagesQuery, (snapshot) => {
+                const messagesList = document.getElementById('messagesList');
+                const emptyState = document.getElementById('emptyState');
+                const loading = document.getElementById('loading');
+                const wishCount = document.getElementById('wishCount');
+
+                loading.classList.add('hidden');
+
+                if (!snapshot.exists()) {
+                    messagesList.innerHTML = '';
+                    emptyState.classList.remove('hidden');
+                    wishCount.textContent = '0';
+                    document.getElementById('globalWishes').textContent = '0';
+                    return;
+                }
+
+                emptyState.classList.add('hidden');
+                const messages = [];
+                snapshot.forEach((child) => {
+                    messages.push({ id: child.key, ...child.val() });
+                });
+
+                wishCount.textContent = messages.length;
+                document.getElementById('globalWishes').textContent = messages.length;
+                messagesList.innerHTML = messages.reverse().map(msg => `
+                    <div class="minimal-glass p-3 rounded-2xl hover-lift animate-fade-in">
+                        <div class="flex items-start gap-2 mb-2">
+                            <div class="w-6 h-6 rounded-full bg-white/5 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-user text-xs text-gray-400"></i>
+                            </div>
+                            <div class="flex-1">
+                                <p class="font-semibold text-xs">${msg.name}</p>
+                                <p class="text-xs text-gray-500">${new Date(msg.timestamp).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-300 leading-relaxed">${msg.message}</p>
+                    </div>
+                `).join('');
+            });
+        }
+
+        loadMessages();
+
+        // Refresh messages
+        document.getElementById('refreshWishes').addEventListener('click', () => {
+            document.getElementById('loading').classList.remove('hidden');
+            setTimeout(() => {
+                loadMessages();
+                createSparkEffect();
+            }, 500);
+        });
+
+        // Form Submit
+        document.getElementById('wishForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('nameInput').value.trim();
+            const message = document.getElementById('messageInput').value.trim();
+
+            if (!name || !message) return;
+
+            try {
+                await push(messagesRef, {
+                    name: name,
+                    message: message,
+                    timestamp: Date.now()
+                });
+
+                // Celebration effects
+                createFirework(window.innerWidth / 2, window.innerHeight / 2);
+                
+                confetti({
+                    particleCount: 100,
+                    spread: 80,
+                    origin: { y: 0.6 },
+                    colors: ['#ffffff', '#888888', '#000000']
+                });
+
+                document.getElementById('nameInput').value = '';
+                document.getElementById('messageInput').value = '';
+
+                // Scroll to messages
+                document.getElementById('messagesListContainer').scrollTop = 0;
+                
+                // Spark effect
+                createSparkEffect();
+            } catch (error) {
+                alert('Gagal mengirim harapan. Silakan coba lagi.');
+                console.error(error);
+            }
+        });
+
+        // Spark Effect
+        function createSparkEffect() {
+            for (let i = 0; i < 15; i++) {
+                const spark = document.createElement('div');
+                spark.className = 'spark';
+                spark.style.left = '50%';
+                spark.style.top = '50%';
+                spark.style.animation = 'spark 0.6s ease-out forwards';
+                document.getElementById('particles').appendChild(spark);
+                
+                setTimeout(() => {
+                    spark.remove();
+                }, 600);
+            }
+        }
+
+        // Auto-create some celebration elements
+        setTimeout(() => {
+            releaseBalloons(5);
+        }, 2000);
+    </script>
+</body>
+</html>
